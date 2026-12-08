@@ -322,7 +322,7 @@ The scan identified four live hosts: `10.0.0.1`, `10.0.0.2`, `10.0.0.9`, and `10
 ## 👤 Author Information
 
 **Author:** Landry Kasapato Semilwo  
-**Role:** Junior Cybersecurity Engineer  
+**Role:** Cybersecurity Intern (Penetration Testing)  
 **Program:** Cybersecurity program at Networkwalks  
 **Week:** 02  
 **Repository:** GitHub 
